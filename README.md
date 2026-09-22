@@ -54,6 +54,8 @@
 Right now, I only use Instagram
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/smartins-dev/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   <a href="https://www.instagram.com/smartins.dev" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
